@@ -20,7 +20,7 @@ I'm constantly exploring new technologies, much like Taylor Swift explores diffe
 
 Feel free to reach out! Let's connect and create something amazing together:
 
-- 📧 Email: [qemhernandez1@tip.edu.ph](mailto:qemhernandez1@tip.edu.ph)
+- 📧 Email: [eujean.hernandez@outlook.com](mailto:qemhernandez1@tip.edu.ph)
 - 💼 LinkedIn: [Connect with me on LinkedIn](https://www.linkedin.com/in/eujean-marie-hernandez-6126b2247/)
 
 ## My Toolbox 🛠️
